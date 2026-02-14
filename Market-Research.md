@@ -1,4 +1,16 @@
-Research at least 5 similar products currently available in the market. (ShopeeFood, Grab, Tiktok, Youtube, Google Map)
+# Market Research
+
+Research at least 5 similar products currently available in the market. (ShopeeFood/Grab, Tiktok/Youtube, Google Map, Facebook, Online newspaper)
+
+## ShopeeFood/Grab
+
+## Tiktok/Youtube
+
+## Google Map
+
+## Facebook
+
+## Online newspaper
 
 A table of comparison between existing products
 
