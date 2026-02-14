@@ -1,4 +1,4 @@
-Research at least 5 similar products currently available in the market.
+Research at least 5 similar products currently available in the market. (ShopeeFood, Grab, Tiktok, Youtube, Google Map)
 
 A table of comparison between existing products
 
