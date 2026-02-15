@@ -1,6 +1,6 @@
-# Tổng quan Dự án Tinner (Project Overview) 🍔
+# Tổng quan Dự án Tinner
 
-## 1. Tên dự án (Project Name)
+## 1. Tên dự án
 **Tinner**
 *(Sự kết hợp giữa "Tinder" và "Dinner")*
 
@@ -12,9 +12,9 @@
 
 ---
 
-## 3. Mục đích dự án (Purpose)
+## 3. Mục đích dự án
 
-### Vấn đề (The Problem): "Hôm nay ăn gì?"
+### Vấn đề: "Hôm nay ăn gì?"
 Trong cuộc sống bận rộn hiện nay, câu hỏi đơn giản *"Trưa nay ăn gì?"* lại trở thành một nỗi ám ảnh mỗi ngày.
 - **Quá tải lựa chọn (Decision Fatigue):** Người dùng bị "ngợp" trước danh sách hàng trăm quán ăn trên các ứng dụng giao đồ ăn (ShopeeFood, GrabFood).
 - **Lãng phí thời gian:** Trung bình mỗi người mất từ 15-30 phút chỉ để lướt, tranh luận và cuối cùng chọn đại một món mì gói vì quá mệt mỏi.
@@ -28,7 +28,7 @@ Trong cuộc sống bận rộn hiện nay, câu hỏi đơn giản *"Trưa nay 
 
 ---
 
-## 4. Mục tiêu dự án (Project Goals)
+## 4. Mục tiêu dự án
 
 Nhóm phát triển xác định các mục tiêu dựa trên tiêu chí SMART (Cụ thể, Đo lường được, Khả thi, Liên quan, Có thời hạn).
 
