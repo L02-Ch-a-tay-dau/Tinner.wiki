@@ -29,7 +29,7 @@ Dưới đây là biểu đồ phân tích thứ tự ưu tiên hiện thực c�
 
 ```mermaid
 quadrantChart
-    title Ma trận Tác động - Nỗ lực (Impact vs Effort)
+    title Ma trận Tác động - Nỗ lực (Cập nhật 2026)
     x-axis "Nỗ lực thấp (Dễ)" --> "Nỗ lực cao (Khó)"
     y-axis "Tác động thấp" --> "Tác động cao"
     quadrant-1 "Dự án Chiến lược"
