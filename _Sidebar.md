@@ -1,7 +1,7 @@
 ## 📂 Mục lục (Navigation)
 * [🏠 Tổng quan (Home)](Home)
 * [📊 Nghiên cứu thị trường](Market-Research)
-* [💼 Mô hình kinh doanh](Business-Model-Canvas)
+* [💼 Mô hình kinh doanh](Business-Canvas)
 * [⭐ Tính năng MVP](MVP-Features)
 * [🔄 Luồng người dùng](User-Flows)
 
