@@ -1,41 +1,52 @@
-# Tổng quan
+# Project Overview 🍔
 
-## 1. Tên dự án
+![Tinner Banner](https://via.placeholder.com/800x200.png?text=Tinner+-+Swipe+Right+for+a+Bite)
+*(Note: Replace this image link with your actual group logo/banner)*
+
+---
+
+## 1. Project Name
 **Tinner**
-*(Tên gọi là sự kết hợp giữa **"Tinder"** - cơ chế vuốt, và **"Dinner"** - bữa ăn)*
+*(A portmanteau of **"Tinder"** - the swiping mechanism, and **"Dinner"** - the meal)*
 
-## 2. Khẩu hiệu
-> **"Swipe Right for Bite – Vuốt là Chốt, Ăn là Ghiền"**
+---
 
-## 3. Mục đích dự án (Project Purpose)
+## 2. Slogan
+> **"Swipe Right for a Bite"**
 
-### Vấn đề
-Trong nhịp sống hiện đại, câu hỏi *"Hôm nay ăn gì?"* đã trở thành một nỗi ám ảnh (Decision Fatigue) đối với sinh viên và nhân viên văn phòng:
-* **Ma trận lựa chọn:** Các ứng dụng giao đồ ăn hiện tại (ShopeeFood, Grab) hiển thị danh sách hàng trăm quán ăn dạng liệt kê, khiến người dùng bị "ngợp" thông tin.
-* **Tốn thời gian:** Trung bình người dùng mất 15-20 phút chỉ để lướt và tranh luận, dẫn đến việc chọn đại một món không ưng ý hoặc bỏ bữa.
-* **Nghịch lý của sự lựa chọn (Paradox of Choice):** Càng nhiều lựa chọn, con người càng khó đưa ra quyết định và càng ít hài lòng với quyết định đó.
+---
 
-### Giải pháp của Tinner
-**Tinner** giải quyết bài toán "tê liệt phân tích" (Analysis Paralysis) bằng cách đơn giản hóa tối đa quy trình ra quyết định:
-* **Giao diện Tập trung (Single-View):** Chỉ hiển thị **một món ăn** tại một thời điểm. Người dùng không bị phân tâm bởi các lựa chọn khác.
-* **Trải nghiệm Game hóa (Gamification):** Áp dụng cơ chế **"Vuốt Trái (Bỏ qua) - Vuốt Phải (Thích)"**. Biến việc chọn món căng thẳng thành một trò chơi thú vị.
-* **Công cụ chốt đơn (Decision Maker):** Tính năng **"Vòng quay định mệnh"** giúp chọn ngẫu nhiên 1 quán từ danh sách người dùng đã thích, giúp chốt đơn trong tích tắc.
+## 3. Project Purpose
 
-## 4. Mục tiêu dự án
+### 🔴 The Problem (The Pain Point)
+In modern life, the question *"What should we eat today?"* has become a daily obsession (**Decision Fatigue**) for students and office workers:
+* **Choice Matrix (Overload):** Current food delivery apps (ShopeeFood, Grab) display lists of hundreds of restaurants in a scrollable format, overwhelming users with information.
+* **Time-Consuming:** On average, users spend 15-20 minutes just scrolling and debating, often leading to choosing a random unsatisfactory dish or skipping the meal entirely.
+* **The Paradox of Choice:** The more options available, the harder it is for people to make a decision, and the less satisfied they are with that decision.
 
-### Mục tiêu Sản phẩm (Product Goals)
-1.  **Giải quyết "Nghịch lý lựa chọn":** Giúp người dùng đi từ lúc mở App đến lúc quyết định được món ăn trong vòng **5 phút**.
-2.  **Trải nghiệm Visual-first:** Xây dựng giao diện tập trung vào hình ảnh món ăn để kích thích vị giác ("Ăn bằng mắt").
-3.  **Hoàn thiện MVP (Phiên bản khả dụng tối thiểu):** Tập trung hiện thực hóa 6 tính năng cốt lõi giải quyết trọn vẹn luồng đi của người dùng (User Flow):
-    * **Thẻ thông tin (Restaurant Info Card):** Hiển thị trực quan hình ảnh, menu tóm tắt và review trích dẫn.
-    * **Cơ chế Vuốt (Swipe Logic):** Thao tác Like/Dislike mượt mà để lọc quán nhanh.
-    * **Vòng quay định mệnh (Decision Maker):** Tính năng chọn ngẫu nhiên 1 quán duy nhất từ danh sách đã thích (Giải quyết việc phân vân).
-    * **Bộ lọc nâng cao (Smart Filters):** Lọc theo Bán kính, Mức giá ($ - $$$) và Loại ẩm thực.
-    * **My Tinner (Yêu thích):** Lưu trữ danh sách quán "tủ" để xem lại sau này.
-    * **Tích hợp Bản đồ (Map View):** Chuyển hướng sang Google Maps chỉ với 1 chạm.
-4.  **Trải nghiệm người dùng (UX):** Xây dựng giao diện "Visual-first" (ưu tiên hình ảnh), trực quan và dễ sử dụng cho người không rành công nghệ.
+### 🟢 Tinner's Solution
+**Tinner** solves the "Analysis Paralysis" problem by simplifying the decision-making process to the maximum:
+* **Single-View Interface:** Only displays **one dish** at a time. Users are not distracted by other options.
+* **Gamified Experience (Gamification):** Applies the **"Swipe Left (Pass) - Swipe Right (Like)"** mechanism. This turns stressful food selection into a fun and engaging game.
+* **Decision Maker Tool:** The **"Wheel of Destiny"** feature randomly selects one restaurant from the user's liked list, helping them "close the deal" instantly.
 
-### Mục tiêu Kỹ thuật & Học thuật (Technical Goals)
-1.  **Kiến trúc Android:** ?
-2.  **Công nghệ cốt lõi:** ?
-3.  **Quy trình phát triển phần mềm:** ?
+---
+
+## 4. Project Goals
+
+### 🎯 Product Goals
+1.  **Solve the "Paradox of Choice":** Help users go from opening the App to deciding on a meal in under **5 minutes**.
+2.  **Visual-first Experience:** Build an interface focused on food imagery to stimulate the appetite ("Eat with your eyes").
+3.  **Complete MVP (Minimum Viable Product):** Focus on implementing 6 core features that fully resolve the User Flow:
+    * **Restaurant Info Card:** Visually displays images, summary menus, and highlighted reviews.
+    * **Swipe Logic:** Smooth Like/Dislike interactions to quickly filter restaurants.
+    * **Decision Maker (Wheel of Destiny):** Randomly selects a single unique restaurant from the liked list (Solves indecision).
+    * **Smart Filters:** Filter by Radius, Price Level ($ - $$$), and Cuisine Type.
+    * **My Tinner (Favorites):** Store the list of "go-to" restaurants to revisit later.
+    * **Map View Integration:** Redirect to Google Maps with a single touch.
+4.  **User Experience (UX):** Build a "Visual-first" interface that is intuitive and easy to use for non-tech-savvy users.
+
+### 💻 Technical & Academic Goals
+1.  **Android Architecture:** ?
+2.  **Core Technologies:** ?
+3.  **Software Development Process:** ?
