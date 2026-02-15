@@ -14,15 +14,14 @@ Dưới đây là 10 tính năng quan trọng được tích hợp trong hệ th
 | 8 | **Đặt chỗ & Liên hệ (Call to Action)** | Cung cấp nút gọi điện trực tiếp hoặc form đặt bàn đơn giản gửi đến nhà hàng. | Rút ngắn quy trình từ lúc tìm kiếm đến lúc thực hiện hành vi ăn uống. |
 | 9 | **Lộ trình "Food Tour"** | Gợi ý chuỗi các quán gần nhau cho một buổi tối (Ăn chính -> Tráng miệng -> Pub/Bar). | Tạo ra trải nghiệm trọn vẹn và gợi ý những địa điểm người dùng có thể chưa biết. |
 | 10 | **Bộ sưu tập (My Tinder)** | Lưu trữ và phân loại các quán đã Like thành các danh sách riêng (Hẹn hò, Nhậu cuối tuần, Ăn sáng...). | Giúp người dùng quản lý kho dữ liệu ẩm thực cá nhân một cách khoa học. |
-
 ---
 ## 📊 Ma trận Ưu tiên Tính năng (Impact vs Effort Matrix)
 
-Dưới đây là biểu đồ phân tích thứ tự ưu tiên hiện thực các tính năng dựa trên mức độ tác động đến người dùng và nỗ lực phát triển.
+Phân tích thứ tự hiện thực dựa trên thang điểm Tác động (Impact) và Nỗ lực (Effort).
 
 ```mermaid
 quadrantChart
-    title Ma trận Tác động - Nỗ lực (Impact vs Effort)
+    title Ma trận Tác động - Nỗ lực
     x-axis "Nỗ lực thấp (Dễ)" --> "Nỗ lực cao (Khó)"
     y-axis "Tác động thấp" --> "Tác động cao"
     quadrant-1 "Dự án Chiến lược"
@@ -39,8 +38,6 @@ quadrantChart
     "Gợi ý thông minh (AI)": [0.9, 0.8]
     "Tích hợp API Review": [0.7, 0.5]
     "Lộ trình Food Tour": [0.9, 0.6]
----
-
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
 
 Việc lựa chọn các tính năng trên không chỉ dựa trên yếu tố công nghệ mà còn tập trung vào việc giải quyết triệt để các "điểm đau" (pain points) của người dùng trong việc ăn uống hàng ngày.
