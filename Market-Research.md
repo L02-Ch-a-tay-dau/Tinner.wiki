@@ -587,3 +587,5 @@ If the platform relies on curated discovery, maintaining:
 
 - Becomes critical to long-term trust.
 
+> [🔙 Quay lại: Project Overview](Home) | [Tiếp theo: Business Model Canvas ➡️](Business-Canvas)
+
