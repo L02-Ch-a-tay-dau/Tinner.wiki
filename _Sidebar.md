@@ -1,9 +1,10 @@
 ## 📂 Mục lục (Navigation)
-* [🏠 Tổng quan (Home)](Home)
-* [📊 Nghiên cứu thị trường](Market-Research)
-* [💼 Mô hình kinh doanh](Business-Canvas)
-* [⭐ Tính năng MVP](MVP-Features)
-* [🔄 Luồng người dùng](User-Flows)
+* [Home](Home)
+* [Project Overview](Project-Overview)
+* [Market Research](Market-Research)
+* [Business Canvas](Business-Canvas)
+* [MVP Features](MVP-Features)
+* [User Flows](User-Flows)
 
 ---
 
