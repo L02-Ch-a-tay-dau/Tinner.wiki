@@ -1,7 +1,7 @@
 # Tổng quan
 
 ## 1. Tên dự án
-# **Tinner**
+**Tinner**
 *(Tên gọi là sự kết hợp giữa **"Tinder"** - cơ chế vuốt, và **"Dinner"** - bữa ăn)*
 
 ## 2. Khẩu hiệu
