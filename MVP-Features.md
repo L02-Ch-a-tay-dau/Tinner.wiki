@@ -16,7 +16,29 @@ Dưới đây là 10 tính năng quan trọng được tích hợp trong hệ th
 | 10 | **Bộ sưu tập (My Tinder)** | Lưu trữ và phân loại các quán đã Like thành các danh sách riêng (Hẹn hò, Nhậu cuối tuần, Ăn sáng...). | Giúp người dùng quản lý kho dữ liệu ẩm thực cá nhân một cách khoa học. |
 
 ---
-[Ma trận](https://docs.google.com/spreadsheets/d/1UY5VSFJTKEilDm1Iv6syvJZZHEPvV3166QYsltGDhpk/edit?usp=sharing)
+## 📊 Ma trận Ưu tiên Tính năng (Impact vs Effort Matrix)
+
+Dưới đây là biểu đồ phân tích thứ tự ưu tiên hiện thực các tính năng dựa trên mức độ tác động đến người dùng và nỗ lực phát triển.
+
+```mermaid
+quadrantChart
+    title Ma trận Tác động - Nỗ lực (Impact vs Effort)
+    x-axis "Nỗ lực thấp (Dễ)" --> "Nỗ lực cao (Khó)"
+    y-axis "Tác động thấp" --> "Tác động cao"
+    quadrant-1 "Dự án Chiến lược"
+    quadrant-2 "Thắng nhanh (Quick Wins)"
+    quadrant-3 "Tính năng bổ trợ"
+    quadrant-4 "Cân nhắc loại bỏ"
+    "Thẻ thông tin (Info Card)": [0.3, 0.9]
+    "Bộ lọc nâng cao (Filters)": [0.3, 0.8]
+    "Vòng quay may mắn (Spin)": [0.2, 0.5]
+    "Bản đồ & Chỉ đường (Map)": [0.4, 0.8]
+    "Danh sách yêu thích": [0.5, 0.8]
+    "Đặt chỗ / Liên hệ (CTA)": [0.3, 0.6]
+    "Chế độ Match Nhóm": [0.8, 0.9]
+    "Gợi ý thông minh (AI)": [0.9, 0.8]
+    "Tích hợp API Review": [0.7, 0.5]
+    "Lộ trình Food Tour": [0.9, 0.6]
 
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
 
