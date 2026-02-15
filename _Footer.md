@@ -39,3 +39,6 @@ Nhóm phát triển xác định các mục tiêu dựa trên tiêu chí SMART (
     - Cơ chế Vuốt (Swipe Logic).
     - Lưu trữ danh sách yêu thích cục bộ (Local Database).
     - Tích hợp Google Maps để xem vị trí quán.
+
+---
+> [Tiếp theo: Nghiên cứu thị trường ➡️](Market-Research)
