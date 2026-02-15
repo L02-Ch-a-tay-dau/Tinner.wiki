@@ -10,4 +10,4 @@
 ## 🔗 Tài nguyên (Resources)
 * [GitHub Repository](../)
 * [Project Board (Tiến độ)](../projects?query=is%3Aopen)
-* [Figma Design](https://www.figma.com/) *(Thay link Figma nhóm bạn vào đây)*
+* [Figma Design](https://www.figma.com/)
