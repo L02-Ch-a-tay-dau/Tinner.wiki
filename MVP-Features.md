@@ -38,7 +38,7 @@ quadrantChart
     quadrant-4 "Cân nhắc loại bỏ"
     "Thẻ thông tin (Info Card)": [0.3, 0.9]
     "Bộ lọc nâng cao (Filters)": [0.3, 0.8]
-    "Vòng quay may mắn (Spin)": [0.5, 0.2]
+    "Vòng quay may mắn (Spin)": [0.4, 0.5]
     "Bản đồ & Chỉ đường (Map)": [0.4, 0.8]
     "Danh sách yêu thích": [0.5, 0.9]
     "Đặt chỗ / Liên hệ (CTA)": [0.3, 0.6]
