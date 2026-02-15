@@ -40,6 +40,7 @@ quadrantChart
     "Tích hợp API Review": [0.7, 0.5]
     "Lộ trình Food Tour": [0.9, 0.6]
 ---
+
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
 
 Việc lựa chọn các tính năng trên không chỉ dựa trên yếu tố công nghệ mà còn tập trung vào việc giải quyết triệt để các "điểm đau" (pain points) của người dùng trong việc ăn uống hàng ngày.
