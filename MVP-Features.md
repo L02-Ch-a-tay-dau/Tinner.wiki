@@ -46,7 +46,7 @@ quadrantChart
     "Gợi ý thông minh (AI)": [0.9, 0.8]
     "Tích hợp API Review": [0.7, 0.5]
     "Lộ trình Food Tour": [0.9, 0.6]
-
+```
 
 
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
