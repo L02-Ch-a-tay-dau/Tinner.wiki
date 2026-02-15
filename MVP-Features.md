@@ -16,6 +16,7 @@ Dưới đây là 10 tính năng quan trọng được tích hợp trong hệ th
 | 10 | **Bộ sưu tập (My Tinder)** | Lưu trữ và phân loại các quán đã Like thành các danh sách riêng (Hẹn hò, Nhậu cuối tuần, Ăn sáng...). | Giúp người dùng quản lý kho dữ liệu ẩm thực cá nhân một cách khoa học. |
 
 ---
+[Ma trận](https://docs.google.com/spreadsheets/d/1UY5VSFJTKEilDm1Iv6syvJZZHEPvV3166QYsltGDhpk/edit?usp=sharing)
 
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
 
