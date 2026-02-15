@@ -40,7 +40,7 @@ quadrantChart
     "Bộ lọc nâng cao (Filters)": [0.3, 0.8]
     "Vòng quay may mắn (Spin)": [0.2, 0.5]
     "Bản đồ & Chỉ đường (Map)": [0.4, 0.8]
-    "Danh sách yêu thích": [0.5, 0.8]
+    "Danh sách yêu thích": [0.5, 0.9]
     "Đặt chỗ / Liên hệ (CTA)": [0.3, 0.6]
     "Chế độ Match Nhóm": [0.8, 0.9]
     "Gợi ý thông minh (AI)": [0.9, 0.8]
