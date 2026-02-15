@@ -23,8 +23,6 @@ Trong nhịp sống hiện đại, câu hỏi *"Hôm nay ăn gì?"* đã trở t
 
 ## 4. Mục tiêu dự án
 
-Dự án được xây dựng với các mục tiêu cụ thể theo tiêu chí SMART, chia làm hai khía cạnh: Sản phẩm và Kỹ thuật.
-
 ### Mục tiêu Sản phẩm (Product Goals)
 1.  **Giải quyết "Nghịch lý lựa chọn":** Giúp người dùng đi từ lúc mở App đến lúc quyết định được món ăn trong vòng **5 phút**.
 2.  **Trải nghiệm Visual-first:** Xây dựng giao diện tập trung vào hình ảnh món ăn để kích thích vị giác ("Ăn bằng mắt").
