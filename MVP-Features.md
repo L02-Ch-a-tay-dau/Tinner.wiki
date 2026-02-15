@@ -25,11 +25,11 @@ Hệ thống tích hợp 10 tính năng quan trọng nhằm tối ưu hóa trả
 
 ## 📊 Ma trận Ưu tiên Tính năng (Impact vs Effort Matrix)
 
-Phân tích thứ tự hiện thực dựa trên thang điểm **Tác động (Impact)** và **Nỗ lực (Effort)**.
+Dưới đây là biểu đồ phân tích thứ tự ưu tiên hiện thực các tính năng dựa trên mức độ tác động đến người dùng và nỗ lực phát triển.
 
 ```mermaid
 quadrantChart
-    title Ma trận Tác động - Nỗ lực
+    title Ma trận Tác động - Nỗ lực (Impact vs Effort)
     x-axis "Nỗ lực thấp (Dễ)" --> "Nỗ lực cao (Khó)"
     y-axis "Tác động thấp" --> "Tác động cao"
     quadrant-1 "Dự án Chiến lược"
@@ -47,7 +47,6 @@ quadrantChart
     "Tích hợp API Review": [0.7, 0.5]
     "Lộ trình Food Tour": [0.9, 0.6]
 ```
-
 
 ## 🎯 Tầm nhìn sản phẩm & Lý do ưu tiên tính năng (Product Rationale)
 
