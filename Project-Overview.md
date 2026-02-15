@@ -1,17 +1,14 @@
 # Tổng quan Dự án (Project Overview) 
 
----
 
 ## 1. Tên dự án (Project Name)
 # **Tinner**
 *(Tên gọi là sự kết hợp giữa **"Tinder"** - cơ chế vuốt, và **"Dinner"** - bữa ăn)*
 
----
 
 ## 2. Khẩu hiệu (Slogan)
 > **"Swipe Right for Bite – Vuốt là Chốt, Ăn là Ghiền"**
 
----
 
 ## 3. Mục đích dự án (Project Purpose)
 
@@ -27,7 +24,6 @@ Trong nhịp sống hiện đại, câu hỏi *"Hôm nay ăn gì?"* đã trở t
 * **Trải nghiệm Game hóa (Gamification):** Áp dụng cơ chế **"Vuốt Trái (Bỏ qua) - Vuốt Phải (Thích)"**. Biến việc chọn món căng thẳng thành một trò chơi thú vị.
 * **Công cụ chốt đơn (Decision Maker):** Tính năng **"Vòng quay định mệnh"** giúp chọn ngẫu nhiên 1 quán từ danh sách người dùng đã thích, giúp chốt đơn trong tích tắc.
 
----
 
 ## 4. Mục tiêu dự án (Project Goals)
 
