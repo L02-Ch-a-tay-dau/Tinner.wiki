@@ -34,7 +34,8 @@ Dự án được xây dựng với các mục tiêu cụ thể theo tiêu chí 
     * **Vòng quay định mệnh (Decision Maker):** Tính năng chọn ngẫu nhiên 1 quán duy nhất từ danh sách đã thích (Giải quyết việc phân vân).
     * **Bộ lọc nâng cao (Smart Filters):** Lọc theo Bán kính, Mức giá ($ - $$$) và Loại ẩm thực.
     * **My Tinner (Yêu thích):** Lưu trữ danh sách quán "tủ" để xem lại sau này.
-    * **Tích hợp Bản đồ (Map View):** Chuyển hướng sang Google Maps chỉ với 1 chạm.3.  **Trải nghiệm người dùng (UX):** Xây dựng giao diện "Visual-first" (ưu tiên hình ảnh), trực quan và dễ sử dụng cho người không rành công nghệ.
+    * **Tích hợp Bản đồ (Map View):** Chuyển hướng sang Google Maps chỉ với 1 chạm.
+4.  **Trải nghiệm người dùng (UX):** Xây dựng giao diện "Visual-first" (ưu tiên hình ảnh), trực quan và dễ sử dụng cho người không rành công nghệ.
 
 ### Mục tiêu Kỹ thuật & Học thuật (Technical Goals)
 1.  **Kiến trúc Android:** ?
