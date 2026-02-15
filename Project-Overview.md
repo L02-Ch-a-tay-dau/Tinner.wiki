@@ -39,12 +39,6 @@ Dự án được xây dựng với các mục tiêu cụ thể theo tiêu chí 
 3.  **Trải nghiệm người dùng (UX):** Xây dựng giao diện "Visual-first" (ưu tiên hình ảnh), trực quan và dễ sử dụng cho người không rành công nghệ.
 
 ### Mục tiêu Kỹ thuật & Học thuật (Technical Goals)
-1.  **Kiến trúc Android:** Áp dụng thành thạo mô hình **MVVM (Model-View-ViewModel)** để đảm bảo code sạch (Clean Code) và dễ bảo trì.
-2.  **Công nghệ cốt lõi:**
-    * **Room Database:** Quản lý dữ liệu cục bộ (Caching).
-    * **Retrofit:** Xử lý Networking và API call.
-    * **Coroutines/Flow:** Xử lý tác vụ bất đồng bộ hiệu quả.
-3.  **Quy trình phát triển phần mềm:**
-    * Thực hành **Scrum Framework** thông qua GitHub Projects.
-    * Quản lý phiên bản chặt chẽ với **Git Flow**.
-    * Thiết lập CI/CD cơ bản (nếu thời gian cho phép).
+1.  **Kiến trúc Android:** ?
+2.  **Công nghệ cốt lõi:** ?
+3.  **Quy trình phát triển phần mềm:** ?
