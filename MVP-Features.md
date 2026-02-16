@@ -29,23 +29,23 @@ The following chart analyzes the prioritization of features based on user impact
 
 ```mermaid
 quadrantChart
-    title Impact vs. Effort Matrix (2026 Update)
+    title Impact vs. Effort Matrix
     x-axis "Low Effort (Easy)" --> "High Effort (Hard)"
     y-axis "Low Impact" --> "High Impact"
     quadrant-1 "Strategic Projects"
     quadrant-2 "Quick Wins"
     quadrant-3 "Supportive Features"
     quadrant-4 "Consider Discarding"
-    "Info Card": [0.3, 0.9]
-    "Smart Filters": [0.3, 0.8]
-    "Lucky Spin": [0.4, 0.5]
-    "Map Integration": [0.4, 0.8]
-    "Personal Collections": [0.5, 0.9]
-    "CTA / Booking": [0.3, 0.6]
-    "Group Match": [0.8, 0.9]
-    "AI Recommendation": [0.9, 0.8]
-    "3rd-Party Reviews": [0.7, 0.5]
-    "Food Tour": [0.9, 0.6]
+    "Info Card": [0.25, 0.92]
+    "Smart Filters": [0.25, 0.78]
+    "Map Integration": [0.42, 0.75]
+    "Personal Collections": [0.48, 0.95]
+    "CTA / Booking": [0.32, 0.60]
+    "Lucky Spin": [0.38, 0.48]
+    "Group Match": [0.75, 0.92]
+    "AI Recommendation": [0.92, 0.82]
+    "3rd-Party Reviews": [0.72, 0.48]
+    "Food Tour": [0.90, 0.62]
 ```
 
 
