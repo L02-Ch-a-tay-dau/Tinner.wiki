@@ -47,3 +47,28 @@ quadrantChart
     "3rd-Party Reviews": [0.7, 0.5]
     "Food Tour": [0.9, 0.6]
 ```
+## 🎯 Product Rationale
+
+Our feature selection is driven by the goal of solving specific user pain points in their daily dining journey.
+
+---
+
+### 1. Focusing on Core Values: Discover & Decide
+The heart of the app is supporting two critical actions: **Discovery** and **Decision**. We are not building a static restaurant directory; we are building a tool that helps users find new food and end their indecision quickly.
+
+### 2. "Visual-First" Philosophy
+> "People eat with their eyes before they eat with their mouths."
+
+Without vibrant food imagery and transparent information (price, atmosphere, variety), users feel hesitant. Therefore, the **Restaurant Info Card** is prioritized to evoke emotion and build trust from the very first glance.
+
+### 3. Solving the Paradox of Choice
+The biggest pain point today isn't "having nothing to eat," but **"having too many choices."**
+
+* Features like the **Lucky Spin** and **Group Match** turn choosing a restaurant from a stressful debate into a fun game (**Gamification**).
+* This is our core differentiator, making the app a companion rather than just a lookup tool.
+
+### 4. Retention Strategy
+The **Personal Collections** feature acts as the "hook" between the user and the app. When users invest effort into saving their favorite spots, they create a valuable personal database, significantly increasing the **Retention Rate**.
+
+### 5. Elevating Experience with "Food Tours"
+The food tour itinerary stimulates curiosity and excitement. We want to turn a standard dinner into a **Micro-adventure**. This increases time spent on the app and provides a unique value proposition that competitors often overlook.
