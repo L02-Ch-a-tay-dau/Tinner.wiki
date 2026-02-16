@@ -7,7 +7,7 @@ We address three major pain points in the daily dining experience:
 * **Choice Overload:** Existing apps display hundreds of options at once in a list format, causing cognitive overload and stress.
 * **Social Friction:** "What should we eat?" is a common source of conflict for couples and groups, often leading to frustration or uneven compromises.
 
-### 💡 Solution
+###  Solution
 **FoodMatch** streamlines the decision-making process with three key features:
 * **Swipe-to-Choose Interface:** An intuitive mechanism where users simply "Swipe Right" to like a dish or "Swipe Left" to pass. A match happens only when everyone in the group swipes right.
 * **Integrated Navigation:** Once a place is matched, the app provides instant, turn-by-turn directions to the restaurant via Google Maps or Apple Maps integration.
@@ -19,3 +19,21 @@ We address three major pain points in the daily dining experience:
 * **Fairness:** Eliminates bias; the final choice is mathematically guaranteed to be acceptable to everyone.
 
 ---
+
+## 2. SELL PHASE
+*How we reach the market and compete.*
+
+### Advantage
+* **Gamified UX:** Unlike Google Maps or Yelp (which are static directories), our app provides an entertaining experience.
+* **Competitive Pricing:** Our premium subscription is priced significantly lower than competitors, making it accessible for students and young couples.
+* **Negative Data Utilization:** We capture what users *don't* like to refine recommendations—data that competitors rarely utilize effectively.
+
+###  Customer Segments
+* **Primary:** Gen Z and Millennials (Ages 18-35) in urban areas who dine out or order food frequently.
+* **Secondary:** Office workers looking for quick consensus on lunch spots.
+* **Niche:** "Foodies" who want to discover new places but are overwhelmed by options.
+
+###  Key Metrics
+* **Match Rate:** The percentage of sessions that result in a successful restaurant match.
+* **DAU (Daily Active Users):** Frequency of app usage per day.
+* **Retention Rate:** The percentage of users who return to the app for their next meal decision.
