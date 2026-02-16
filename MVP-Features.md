@@ -41,7 +41,7 @@ quadrantChart
     "Map Integration": [0.42, 0.75]
     "Personal Collections": [0.48, 0.95]
     "CTA / Booking": [0.32, 0.60]
-    "Lucky Spin": [0.4, 0.7]
+    "Lucky Spin": [0.38, 0.48]
     "Group Match": [0.75, 0.92]
     "AI Recommendation": [0.92, 0.82]
     "3rd-Party Reviews": [0.72, 0.48]
