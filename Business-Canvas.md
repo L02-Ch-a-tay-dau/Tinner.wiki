@@ -1,14 +1,3 @@
-Present your Business Model Canvas clearly (use a diagram or table).
-
-Highlight your unique value proposition compared to existing products.
-
-Here is the detailed breakdown of your Business Model Canvas in English, formatted in Markdown.
-
-You can copy this block directly into your GitHub Wiki, right below the table we created earlier.
-
-Markdown
----
-
 ## 1. IDEA PHASE
 *Why does this product exist?*
 
