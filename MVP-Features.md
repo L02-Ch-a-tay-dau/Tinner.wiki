@@ -47,6 +47,8 @@ quadrantChart
     "3rd-Party Reviews": [0.7, 0.5]
     "Food Tour": [0.9, 0.6]
 ```
+
+
 ## 🎯 Product Rationale
 
 Our feature selection is driven by the goal of solving specific user pain points in their daily dining journey.
