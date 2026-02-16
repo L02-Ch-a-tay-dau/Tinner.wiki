@@ -35,7 +35,7 @@ quadrantChart
     "Smart Filters": [0.3, 0.8]
     "Map Integration": [0.42, 0.75]
     "Personal Collections": [0.48, 0.95]
-    "3rd-Party Reviews": [0.72, 0.48]
+    "3rd-Party Reviews": [0.75, 0.40]
 ```
 
 
