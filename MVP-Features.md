@@ -37,7 +37,7 @@ quadrantChart
     quadrant-3 "Supportive Features"
     quadrant-4 "Consider Discarding"
     "Info Card": [0.25, 0.92]
-    "Smart Filters": [0.25, 0.78]
+    "Smart Filters": [0.1, 0.5]
     "Map Integration": [0.42, 0.75]
     "Personal Collections": [0.48, 0.95]
     "CTA / Booking": [0.32, 0.60]
