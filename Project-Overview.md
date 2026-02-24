@@ -32,21 +32,10 @@ In modern life, the question *"What should we eat today?"* has become a daily ob
 
 ---
 
-## 4. Project Goals
-
 ### 🎯 Product Goals
 1.  **Solve the "Paradox of Choice":** Help users go from opening the App to deciding on a meal in under **5 minutes**.
 2.  **Visual-first Experience:** Build an interface focused on food imagery to stimulate the appetite ("Eat with your eyes").
-3.  **Complete MVP (Minimum Viable Product):** Focus on implementing 6 core features that fully resolve the User Flow:
-    * **Restaurant Info Card:** Visually displays images, summary menus, and highlighted reviews.
-    * **Swipe Logic:** Smooth Like/Dislike interactions to quickly filter restaurants.
-    * **Decision Maker (Wheel of Destiny):** Randomly selects a single unique restaurant from the liked list (Solves indecision).
-    * **Smart Filters:** Filter by Radius, Price Level ($ - $$$), and Cuisine Type.
-    * **My Tinner (Favorites):** Store the list of "go-to" restaurants to revisit later.
-    * **Map View Integration:** Redirect to Google Maps with a single touch.
+3.  **Complete MVP (Minimum Viable Product):** Focus on implementing **2 core features** that fully resolve the main User Flow:
+    * **Swipe-to-Match Logic:** Users swipe left (pass) or right (like) on food images. Upon liking a dish, the application immediately reveals the corresponding restaurant that serves it.
+    * **Restaurant Info Card:** Visually displays detailed information about the matched restaurant, including food images, address, opening hours, and basic details so users can make their final decision.
 4.  **User Experience (UX):** Build a "Visual-first" interface that is intuitive and easy to use for non-tech-savvy users.
-
-### 💻 Technical & Academic Goals
-1.  **Android Architecture:** ?
-2.  **Core Technologies:** ?
-3.  **Software Development Process:** ?
