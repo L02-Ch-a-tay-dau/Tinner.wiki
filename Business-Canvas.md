@@ -1,4 +1,3 @@
-# Business canvas
 <img width="1350" height="725" alt="business_canvas" src="https://github.com/user-attachments/assets/13815103-b730-49de-8bff-56c460dd06ff" />
 
 
