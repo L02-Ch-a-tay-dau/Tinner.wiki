@@ -62,8 +62,4 @@ We address three major pain points in the daily dining experience:
 * **Native Advertising:** Restaurants pay for "Sponsored Cards" to appear more frequently in the swipe stack (labeled as Promoted).
 * **Freemium Model:** * *Free:* Basic swiping with ads.
 
-***
 
-***
-
-***
