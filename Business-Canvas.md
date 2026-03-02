@@ -1,3 +1,8 @@
+# Business canvas
+<img width="1350" height="725" alt="business_canvas" src="https://github.com/user-attachments/assets/13815103-b730-49de-8bff-56c460dd06ff" />
+
+
+
 ## 1. IDEA PHASE
 *Why does this product exist?*
 
@@ -56,3 +61,9 @@ We address three major pain points in the daily dining experience:
 * **Affiliate Commissions:** Earning a fee when users click "Order Now" and are redirected to delivery partners (GrabFood, ShopeeFood, UberEats).
 * **Native Advertising:** Restaurants pay for "Sponsored Cards" to appear more frequently in the swipe stack (labeled as Promoted).
 * **Freemium Model:** * *Free:* Basic swiping with ads.
+
+***
+
+***
+
+***
