@@ -37,3 +37,22 @@ We address three major pain points in the daily dining experience:
 * **Match Rate:** The percentage of sessions that result in a successful restaurant match.
 * **DAU (Daily Active Users):** Frequency of app usage per day.
 * **Retention Rate:** The percentage of users who return to the app for their next meal decision.
+
+
+## 3. BUSINESS MODEL
+*How we operate and generate revenue.*
+
+### Channels
+* **Viral Content:** Leveraging TikTok and Instagram Reels with relatable content about "indecisive couples."
+* **Referral Program:** Incentivizing users to invite partners/friends to unlock "Super Likes" or premium features.
+* **ASO (App Store Optimization):** Targeting high-intent keywords like "food decider," "couple apps," and "restaurant finder."
+
+###  Cost Structure
+* **Cloud Infrastructure:** Hosting costs (AWS/Firebase) for real-time socket connections.
+* **Data APIs:** Licensing fees for restaurant data (e.g., Google Places API, Yelp Fusion) – this is the primary operational cost.
+* **User Acquisition:** Paid marketing on social platforms to drive initial downloads.
+
+###  Revenue Streams
+* **Affiliate Commissions:** Earning a fee when users click "Order Now" and are redirected to delivery partners (GrabFood, ShopeeFood, UberEats).
+* **Native Advertising:** Restaurants pay for "Sponsored Cards" to appear more frequently in the swipe stack (labeled as Promoted).
+* **Freemium Model:** * *Free:* Basic swiping with ads.
