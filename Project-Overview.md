@@ -1,7 +1,3 @@
-# Project Overview 🍔
-
----
-
 ## 1. Project Name
 **Tinner**
 *(A portmanteau of **"Tinder"** - the swiping mechanism, and **"Dinner"** - the meal)*
