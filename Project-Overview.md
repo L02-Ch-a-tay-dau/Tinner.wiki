@@ -5,7 +5,7 @@
 ---
 
 ## 2. Slogan
-> **"Swipe Right for a Bite"**
+> **"Swipe To Bite"**
 
 ---
 
