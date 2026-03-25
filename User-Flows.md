@@ -6,7 +6,7 @@ This document describes the user flow diagrams for two crucial MVP features of *
 
 # 🔹 Feature 1 – Swipe to Discover & Save Dishes
 
-![Swipe Flow](https://github.com/user-attachments/assets/76b5d677-3ecf-4acb-a80e-b228c5206676)
+![Swipe Flow](https://github.com/user-attachments/assets/c00738ec-f52b-475f-b053-a347c415c6e1)
 
 ## Overview
 
