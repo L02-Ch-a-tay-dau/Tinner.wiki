@@ -22,7 +22,6 @@ In modern life, the question *"What should we eat today?"* has become a daily ob
 **Tinner** solves the "Analysis Paralysis" problem by simplifying the decision-making process to the maximum:
 * **Single-View Interface:** Only displays **one dish** at a time. Users are not distracted by other options.
 * **Gamified Experience (Gamification):** Applies the **"Swipe Left (Pass) - Swipe Right (Like)"** mechanism. This turns stressful food selection into a fun and engaging game.
-* **Decision Maker Tool:** The **"Wheel of Destiny"** feature randomly selects one restaurant from the user's liked list, helping them "close the deal" instantly.
 
 ---
 
